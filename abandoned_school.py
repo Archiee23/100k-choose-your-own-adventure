@@ -1,21 +1,3 @@
-from os import system
-from rich import print
-
-system("clear||cls")
-
-print("[red on white]ESCAPE THE ABANDONED SCHOOL[/red on white]")
-
-print("You wake up inside an abandoned school.")
-print("You don't remember how you got there.")
-print("All of the doors are locked.")
-print("You hear heavy footsteps coming from upstairs.")
-
-print("")
-print("What do you want to do next?")
-print("1. Explore the hallway")
-print("2. Enter the classroom")
-
-choice = input("Make a choice!:")
 
 if choice == "1":
     print("You walk down the dark hallway.")
@@ -28,11 +10,33 @@ if choice == "1":
     if choice2 == "1":
         print("You enter the science lab.")
         print("You hear something moving behind you.")
+        print("1. Run away")
+        print("2. Investigate the noise")
+
+        choice3 = input("Make a choice!: ")
+
+        if choice3 == "1":
+            print("You run out of the school!")
+            print("[bold green]YOU ESCAPED![/bold green]")
+
+        elif choice3 == "2":
+            print("Something jumps out from behind the desk!")
+            print("[bold red]GAME OVER![/bold red]")
 
     elif choice2 == "2":
         print("You hide in the janitor's closet.")
         print("You find a key sitting on a shelf!")
+        print("1. Use the key to escape")
+        print("2. Keep exploring")
 
-elif choice == "2":
-    print("You enter the creepy classroom.")
-    print("You hear a loud bang behind you.")
+        choice3 = input("Make a choice!: ")
+
+        if choice3 == "1":
+            print("You unlock the exit door!")
+            print("[bold green]YOU ESCAPED![/bold green]")
+
+        elif choice3 == "2":
+            print("You leave the closet.")
+            print("You hear footsteps getting closer.")
+            print("[bold red]GAME OVER![/bold red]")
+
